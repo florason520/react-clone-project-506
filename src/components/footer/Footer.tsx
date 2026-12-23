@@ -105,7 +105,7 @@ function Footer() {
      <div className="border-t border-footer-line pt-10 "></div>
      <nav className="flex justify-between">
       <ul className="flex w-234 flex-wrap gap-x-6 gap-y-3 text-footer leading-6">
-        {termsLinks.map((link, index) => (
+        {termsLinks.map((link) => (
          <TermsLink 
          key={link.label}
          label={link.label}

@@ -1,5 +1,5 @@
-function PauseButton(){
-    return null;
-    ;
+function PauseButton() {
+ return null;
+}
 
 export default PauseButton;
