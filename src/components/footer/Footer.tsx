@@ -17,7 +17,7 @@ function Footer() {
        href="#"
        className="
         flex h-14 w-full items-center justify-center gap-[7.5%] 
-        px-[7.5%] text-footer leading-[1.4]"
+        px-[7.5%] text-footer leading-compact"
       >
        <span
         className="
