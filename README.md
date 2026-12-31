@@ -10,7 +10,4 @@
 
 ### 메인 페이지
 ![alt text](image.png)
-
-### 2. 여행 기사 페이지 구현중
-
-! [alt text] (image-1.png)
+![alt text](image-1.png)
